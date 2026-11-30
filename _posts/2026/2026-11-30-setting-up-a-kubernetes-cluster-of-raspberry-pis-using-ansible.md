@@ -1,11 +1,11 @@
 ---
-title: 'Setting up a Kubernetes Cluster of Rasperry Pis using Ansible'
+title: 'Setting up a Kubernetes Cluster of Raspberry Pis using Ansible'
 permalink: /2026/11/cluster/
-excerpt: Some text
+excerpt: A series of posts where I learn about Ansible by using it to automate the set up and configuration of a small-scale parallel compute cluster
 tags:
   - Raspberry Pi
-  - Cluster
   - Kubernetes
+  - Cluster
   - Ansible
 ---
 
