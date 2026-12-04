@@ -1,6 +1,6 @@
 ---
 title: 'AoC# 2026 - Day 1: Dusty Shed'
-permalink: /2024/12/advent-of-code-2024-day01/
+permalink: /2026/12/advent-of-code-2026-day01/
 excerpt: 'Advent of Code 2026 in C# - Day 1 ⭐️⭐️'
 redirect_from:
   - /aoc-2026-day01/
